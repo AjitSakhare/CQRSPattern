@@ -1,3 +1,4 @@
 <Solution>
-  <Project Path="CQRSPattern.csproj" />
+  <Project Path="../CQRS/CommandService.csproj" Id="f3f0b0e8-3f9d-4a39-8de8-abe0406827f7" />
+  <Project Path="../QueryService/QueryService.csproj" Id="15a1ff8c-c517-44d2-aeb6-c85c2f9309d7" />
 </Solution>
